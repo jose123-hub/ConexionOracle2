@@ -8,10 +8,11 @@ public class Main {
 
         while (true) {
             System.out.println("\n===== MENÚ ALUMNOS =====");
-            System.out.println("1. Insertar alumno");
-            System.out.println("2. Actualizar alumno");
-            System.out.println("3. Eliminar alumno");
-            System.out.println("4. Salir");
+            System.out.println("1 Insertar alumno");
+            System.out.println("2 Actualizar alumno");
+            System.out.println("3 Eliminar alumno");
+            System.out.println("4 Visualizar alumnos");
+            System.out.println("5 Salir");
             System.out.print("Seleccione una opción: ");
 
             int opcion = sc.nextInt();
@@ -47,6 +48,8 @@ public class Main {
                 sc.nextLine();
                 alumnoDAO.eliminar(id);
             } else if (opcion == 4) {
+                alumnoDAO.listar();
+            } else if (opcion == 5) {
                 System.out.println("Saliendo del programa");
                 break;
             } else {
